@@ -5,9 +5,22 @@
 <title>Martech e IA · Michael Rafael</title>
 <style>
 :root{color-scheme:dark;--bg:#101319;--card:#181e27;--text:#f7f5f0;--muted:#bdc5ce;--lime:#d4f783;--border:#353f4c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main,footer{width:min(1120px,92%);margin:auto}header{border-bottom:1px solid var(--border);padding:4rem 0 2.5rem;background:radial-gradient(ellipse at 80% 5%,#29342e,transparent 62%)}header>div{width:min(1120px,92%);margin:auto}h1{font-size:clamp(3.2rem,10vw,7rem);line-height:.96;letter-spacing:-.075em;margin:.2em 0}h2{line-height:1.15}p{color:var(--muted)}.eyebrow,.meta{font-weight:650;color:var(--lime)}.intro{max-width:55ch}a{color:var(--lime)}button{font:inherit;cursor:pointer}nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}nav button,.button{border:1px solid var(--border);border-radius:.5rem;background:var(--card);color:var(--text);padding:.4rem .8rem;display:inline-block;text-decoration:none}nav button[aria-pressed=true],.demo{background:var(--lime);color:var(--bg);border-color:var(--lime)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1rem}.card{background:var(--card);border:1px solid var(--border);border-radius:.8rem;padding:1.3rem;display:flex;flex-direction:column;align-items:flex-start}.card[hidden]{display:none}.meta{font-size:.9rem}.card h2{margin:.6rem 0 0;font-size:1.3rem}.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto}.card p{margin:.7rem 0 1.1rem}footer{padding:2rem 0;color:var(--muted)}dialog{width:min(760px,94vw);max-height:94dvh;border:1px solid var(--border);border-radius:.8rem;background:var(--card);color:var(--text);padding:1rem}dialog::backdrop{background:#080a0dcc}.dialogHead{display:flex;justify-content:space-between;align-items:center;gap:1rem}.dialogHead h2{margin:0}iframe{display:block;background:white;border:0;width:100%;height:min(65dvh,620px);border-radius:.5rem;margin:.8rem 0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main,footer{width:min(1120px,92%);margin:auto}header{border-bottom:1px solid var(--border);padding:4rem 0 2.5rem;background:radial-gradient(ellipse at 80% 5%,#29342e,transparent 62%)}header>div{width:min(1120px,92%);margin:auto}h1{font-size:clamp(3.2rem,10vw,7rem);line-height:.96;letter-spacing:-.075em;margin:.2em 0}h2{line-height:1.15}p{color:var(--muted)}.eyebrow,.meta{font-weight:650;color:var(--lime)}.intro{max-width:55ch}a{color:var(--lime)}button{font:inherit;cursor:pointer}nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}nav button,.button{border:1px solid var(--border);border-radius:.5rem;background:var(--card);color:var(--text);padding:.4rem .8rem;display:inline-block;text-decoration:none}nav button[aria-pressed=true],.demo{background:var(--lime);color:var(--bg);border-color:var(--lime)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1rem}.card{background:var(--card);border:1px solid var(--border);border-radius:.8rem;padding:1.3rem;display:flex;flex-direction:column;align-items:flex-start}.card[hidden]{display:none}.meta{font-size:.9rem}.card h2{margin:.6rem 0 0;font-size:1.3rem}.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto}.card p{margin:.7rem 0 1.1rem}footer{padding:2rem 0;color:var(--muted)}.chatPage{
+  width:min(1240px,100%);margin:auto;padding:clamp(.6rem,2vw,1.25rem);
+  height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:.65rem
+}
+.chatPage[hidden]{display:none}
+.chatHead{display:flex;justify-content:space-between;align-items:center;gap:.5rem 1rem;flex-wrap:wrap}
+.chatHead h2{margin:0;font-size:clamp(1rem,2.5vw,1.35rem)}
+.chatHead p{margin:.2rem 0 0;font-size:.875rem}
+.chatActions{display:flex;align-items:center;gap:.5rem 1rem;flex-wrap:wrap;font-size:.875rem}
+.chatActions .button{min-height:44px}
+.chatPage iframe{display:block;width:100%;height:100%;min-height:0;background:white;border:1px solid var(--border);border-radius:.65rem}
+@media(max-width:640px),(max-height:520px){
+  .chatPage{padding:max(.5rem,env(safe-area-inset-top)) max(.5rem,env(safe-area-inset-right)) max(.5rem,env(safe-area-inset-bottom)) max(.5rem,env(safe-area-inset-left))}
+}
 </style>
-<header><div><div class="eyebrow">Bootcamp SoulCode · Michael Rafael</div><h1>Martech e IA</h1><p class="intro">Atividades, automações e agentes desenvolvidos durante o bootcamp. Explore por módulo e teste as demonstrações disponíveis.</p><a href="https://github.com/michaelrafaelrs/soulcode-martech-ia">Ver repositório do portfólio</a></div></header>
+<div id="catalog"><header><div><div class="eyebrow">Bootcamp SoulCode · Michael Rafael</div><h1>Martech e IA</h1><p class="intro">Atividades, automações e agentes desenvolvidos durante o bootcamp. Explore por módulo e teste as demonstrações disponíveis.</p><a href="https://github.com/michaelrafaelrs/soulcode-martech-ia">Ver repositório do portfólio</a></div></header>
 <main><nav aria-label="Filtrar atividades por módulo"><button data-filter="all" aria-pressed="true">Todos</button><button data-filter="M1" aria-pressed="false">M1 · Fundamentos</button><button data-filter="M2" aria-pressed="false">M2 · Prompts</button><button data-filter="M3" aria-pressed="false">M3 · Automação</button><button data-filter="M4" aria-pressed="false">M4 · Agentes</button></nav><section aria-label="Atividades" class="grid">
 <article class="card" data-module="M4"><span class="meta">M4 · Individual</span><h2>Agente n8n e banco de dados</h2><p>Consulta, cadastro e manutenção de preço e estoque em um catálogo Supabase, com identificação por ID e confirmação antes da exclusão.</p><div class="actions"><button class="button demo" data-chat="https://n8n.orionbytech.com.br/webhook/d096af5e-7195-469f-94e8-dfb96ae052eb/chat">Testar chat</button><a class="button" href="https://github.com/michaelrafaelrs/soulcode-martech-ia/tree/main/agente" target="_blank" rel="noopener noreferrer">GitHub</a></div></article>
 <article class="card" data-module="M4"><span class="meta">M4 · Individual</span><h2>BriefBot — Briefing Escolar</h2><p>Assistente de campanhas educacionais com memória por sessão, perguntas de briefing e regras para lidar com informações ausentes.</p><div class="actions"><button class="button demo" data-chat="https://n8n.orionbytech.com.br/webhook/08f78c3b-cde0-4626-be8b-3eae5a71ca6c/chat">Testar chat</button></div></article>
@@ -26,8 +39,17 @@
 <article class="card" data-module="M1"><span class="meta">M1 · Em grupo</span><h2>Estudo de caso de marketing</h2><p>Revisão de uma peça sobre material reciclado para eliminar alegações ambientais sem evidência.</p><div class="actions"></div></article>
 <article class="card" data-module="M1"><span class="meta">M1 · Em grupo</span><h2>Todas as rotinas precisam de IA?</h2><p>Discussão da Equipe 4 sobre cálculo de investimento em planilha e criação de anúncio a partir de briefing.</p><div class="actions"></div></article>
 </section></main>
-<footer>Portfólio acadêmico · Bootcamp Martech e IA</footer>
-<dialog aria-labelledby="demoTitle"><div class="dialogHead"><h2 id="demoTitle"></h2><form method="dialog"><button class="button">Fechar</button></form></div><p>Use informações fictícias nesta demonstração.</p><iframe title="Chat da demonstração" referrerpolicy="no-referrer"></iframe><a id="external" target="_blank" rel="noopener noreferrer">Abrir chat em outra guia</a></dialog>
+<footer>Portfólio acadêmico · Bootcamp Martech e IA</footer></div>
+<main id="chatPage" class="chatPage" hidden aria-labelledby="chatTitle">
+  <div class="chatHead">
+    <div><h2 id="chatTitle" tabindex="-1"></h2><p>Use informações fictícias nesta demonstração.</p></div>
+    <div class="chatActions">
+      <a id="external" target="_blank" rel="noopener noreferrer">Abrir em outra guia</a>
+      <a class="button" href="#atividades">Voltar às atividades</a>
+    </div>
+  </div>
+  <iframe title="Chat da demonstração" referrerpolicy="no-referrer"></iframe>
+</main>
 <script>
 const filters = document.querySelectorAll('[data-filter]');
 const cards = document.querySelectorAll('.card');
@@ -37,17 +59,45 @@ for (const filter of filters) {
     for (const card of cards) card.hidden = filter.dataset.filter !== 'all' && card.dataset.module !== filter.dataset.filter;
   });
 }
-const demo = document.querySelector('dialog');
-const frame = demo.querySelector('iframe');
+const catalog = document.getElementById('catalog');
+const chatPage = document.getElementById('chatPage');
+const chatTitle = document.getElementById('chatTitle');
+const frame = chatPage.querySelector('iframe');
 const external = document.getElementById('external');
-for (const button of document.querySelectorAll('[data-chat]')) {
-  button.addEventListener('click', () => {
-    document.getElementById('demoTitle').textContent = button.closest('article').querySelector('h2').textContent;
+const routes = ['chat-catalogo', 'chat-briefbot'];
+const chats = new Map();
+let lastButton;
+let catalogScroll = 0;
+
+for (const [index, button] of [...document.querySelectorAll('[data-chat]')].entries()) {
+  const route = routes[index];
+  chats.set(route, button);
+  button.addEventListener('click', () => { location.hash = route; });
+}
+
+function showPage() {
+  const button = chats.get(location.hash.slice(1));
+
+  if (button) {
+    if (!catalog.hidden) catalogScroll = window.scrollY;
+    lastButton = button;
+    chatTitle.textContent = button.closest('article').querySelector('h2').textContent;
     external.href = button.dataset.chat;
     frame.src = button.dataset.chat;
-    demo.showModal();
-  });
+    catalog.hidden = true;
+    chatPage.hidden = false;
+    window.scrollTo(0, 0);
+    chatTitle.focus();
+  } else if (!chatPage.hidden) {
+    chatPage.hidden = true;
+    frame.removeAttribute('src');
+    catalog.hidden = false;
+    window.scrollTo(0, catalogScroll);
+    lastButton?.focus({preventScroll: true});
+  }
 }
-demo.addEventListener('close', () => frame.removeAttribute('src'));
+
+window.addEventListener('hashchange', showPage);
+showPage();
 </script>
 </html>
